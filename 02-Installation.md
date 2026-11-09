@@ -2,7 +2,7 @@
 
 **Page 2 of 4 · Setup in VS Code on macOS**
 
-[1. Home](Home.md) | [2. Installation](02-Installation.md) | [3. Usage](03-Usage.md) | [4. Contributing & Credits](04-Contributing-and-Credits.md)
+[1. Home](https://github.com/fausto-gonzalez/VCC_3/wiki/Home) | [2. Installation](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation) | [3. Usage](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage) | [4. Contributing & Credits](https://github.com/fausto-gonzalez/VCC_3/wiki/04-Contributing-and-Credits)
 
 ## On this page
 
@@ -68,7 +68,7 @@ After editing and saving project files in VS Code, refresh the browser to see yo
 1. Confirm that the Pizza Planet Express home page opens in the browser.
 2. Check that styles and images load correctly.
 3. Test the available navigation and implemented interactions.
-4. Follow the [usage guide](03-Usage.md) to explore the intended customer journey.
+4. Follow the [usage guide](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage) to explore the intended customer journey.
 
 ## Troubleshooting
 
@@ -84,5 +84,5 @@ After editing and saving project files in VS Code, refresh the browser to see yo
 
 ---
 
-**Previous:** [← 1. Home](Home.md)  
-**Next:** [3. Usage →](03-Usage.md)
+**Previous:** [← 1. Home](https://github.com/fausto-gonzalez/VCC_3/wiki/Home)  
+**Next:** [3. Usage →](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage)

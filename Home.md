@@ -2,7 +2,7 @@
 
 **Page 1 of 4 · Project overview**
 
-[1. Home](Home.md) | [2. Installation](02-Installation.md) | [3. Usage](03-Usage.md) | [4. Contributing & Credits](04-Contributing-and-Credits.md)
+[1. Home](https://github.com/fausto-gonzalez/VCC_3/wiki/Home) | [2. Installation](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation) | [3. Usage](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage) | [4. Contributing & Credits](https://github.com/fausto-gonzalez/VCC_3/wiki/04-Contributing-and-Credits)
 
 ## Project name
 
@@ -17,10 +17,10 @@ Read these four pages in order to understand the project, set up a local copy, e
 
 | Order | Page | Contents |
 | --- | --- | --- |
-| 1 | [Home](Home.md) | Project name, detailed description, audience, features, and scope |
-| 2 | [Installation](02-Installation.md) | Requirements, setup, launch instructions, and troubleshooting |
-| 3 | [Usage](03-Usage.md) | Menu browsing, pizza customization, checkout, tracking, rewards, and reviews |
-| 4 | [Contributing & Credits](04-Contributing-and-Credits.md) | Contribution workflow, quality checklist, and acknowledgements |
+| 1 | [Home](https://github.com/fausto-gonzalez/VCC_3/wiki/Home) | Project name, detailed description, audience, features, and scope |
+| 2 | [Installation](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation) | Requirements, setup, launch instructions, and troubleshooting |
+| 3 | [Usage](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage) | Menu browsing, pizza customization, checkout, tracking, rewards, and reviews |
+| 4 | [Contributing & Credits](https://github.com/fausto-gonzalez/VCC_3/wiki/04-Contributing-and-Credits) | Contribution workflow, quality checklist, and acknowledgements |
 
 ## Description
 
@@ -62,16 +62,16 @@ In the classroom prototype, checkout, delivery updates, accounts, and reward bal
 
 ## Wiki location and reading order
 
-Keep all four Markdown files together in the repository's **`docs/wiki/`** folder. Their numbered filenames establish the reading order, and the navigation at the top of each page links to every other page.
+Keep all four Markdown files in the root of the separate **`VCC_3.wiki`** repository. `Home.md` is the landing page; the other pages follow the numbered reading order shown above.
 
-From a README in the repository root, link to this wiki using:
+From the main project's README, link to this wiki using:
 
 ```markdown
-[Pizza Planet Express Wiki](docs/wiki/Home.md)
+[Pizza Planet Express Wiki](https://github.com/fausto-gonzalez/VCC_3/wiki)
 ```
 
-These links are designed for Markdown files within the repository. If the pages are moved to a separate hosted wiki, adapt the links to that wiki's page URLs.
+Keep the `.md` extension on the files themselves. Navigation links point to the rendered GitHub Wiki URLs without `.md`. Keep `installation.gif` beside the Markdown files.
 
 ---
 
-**Next:** [2. Installation →](02-Installation.md)
+**Next:** [2. Installation →](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation)

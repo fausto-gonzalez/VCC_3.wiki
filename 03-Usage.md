@@ -2,7 +2,7 @@
 
 **Page 3 of 4 · Customer guide**
 
-[1. Home](Home.md) | [2. Installation](02-Installation.md) | [3. Usage](03-Usage.md) | [4. Contributing & Credits](04-Contributing-and-Credits.md)
+[1. Home](https://github.com/fausto-gonzalez/VCC_3/wiki/Home) | [2. Installation](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation) | [3. Usage](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage) | [4. Contributing & Credits](https://github.com/fausto-gonzalez/VCC_3/wiki/04-Contributing-and-Credits)
 
 ## On this page
 
@@ -20,7 +20,7 @@
 
 ## Before you begin
 
-Start the application using the [installation guide](02-Installation.md).
+Start the application using the [installation guide](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation).
 
 This page describes the intended customer experience from the client brief. Screen labels are proposed labels and may change during development. Features should be tested only when implemented. Use fictitious details for demonstration orders.
 
@@ -113,9 +113,9 @@ Use this scenario when reviewing the prototype:
 5. Complete a simulated checkout using sample details.
 6. Open the resulting order and inspect its demonstration tracking status.
 
-If something fails, follow the [bug reporting instructions](04-Contributing-and-Credits.md#reporting-bugs).
+If something fails, follow the [bug reporting instructions](https://github.com/fausto-gonzalez/VCC_3/wiki/04-Contributing-and-Credits#reporting-bugs).
 
 ---
 
-**Previous:** [← 2. Installation](02-Installation.md)  
-**Next:** [4. Contributing & Credits →](04-Contributing-and-Credits.md)
+**Previous:** [← 2. Installation](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation)  
+**Next:** [4. Contributing & Credits →](https://github.com/fausto-gonzalez/VCC_3/wiki/04-Contributing-and-Credits)

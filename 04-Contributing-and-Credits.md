@@ -2,7 +2,7 @@
 
 **Page 4 of 4 · Collaboration and acknowledgements**
 
-[1. Home](Home.md) | [2. Installation](02-Installation.md) | [3. Usage](03-Usage.md) | [4. Contributing & Credits](04-Contributing-and-Credits.md)
+[1. Home](https://github.com/fausto-gonzalez/VCC_3/wiki/Home) | [2. Installation](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation) | [3. Usage](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage) | [4. Contributing & Credits](https://github.com/fausto-gonzalez/VCC_3/wiki/04-Contributing-and-Credits)
 
 ## On this page
 
@@ -22,7 +22,7 @@
 
 Contributions can improve the ordering experience, accessibility, visual design, source code, or documentation. Keep each contribution focused on one issue so that it is easy to review.
 
-Read the [project overview](Home.md), complete the [local setup](02-Installation.md), and review the [customer journey](03-Usage.md) before making changes.
+Read the [project overview](https://github.com/fausto-gonzalez/VCC_3/wiki/Home), complete the [local setup](https://github.com/fausto-gonzalez/VCC_3/wiki/02-Installation), and review the [customer journey](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage) before making changes.
 
 ## Reporting bugs
 
@@ -45,7 +45,7 @@ Possible improvements include clearer topping controls, better keyboard navigati
 
 ## Contribution workflow
 
-The example below assumes the shared branch is named `main` and the remote is named `origin`. Adjust these names to match the repository. Start with a clean working tree.
+The application contribution example below applies to the main `VCC_3` repository and assumes the shared branch is named `main` and the remote is named `origin`. Adjust these names to match the repository. Start with a clean working tree.
 
 1. Update your local main branch:
 
@@ -100,14 +100,16 @@ Before requesting review:
 
 ## Documentation guidelines
 
-Keep the wiki in `docs/wiki/` with these four filenames:
+Wiki changes are committed and pushed separately in `VCC_3.wiki` on its `master` branch.
+
+Keep these four files in the root of the separate `VCC_3.wiki` repository:
 
 1. `Home.md`
 2. `02-Installation.md`
 3. `03-Usage.md`
 4. `04-Contributing-and-Credits.md`
 
-Maintain the shared navigation at the top and the previous/next links at the bottom. Use relative links between pages so they continue to work when the repository is cloned or moved.
+Maintain the shared navigation at the top and the previous/next links at the bottom. Link to the rendered GitHub Wiki page URLs without `.md`, while keeping `.md` on the actual filenames. Preserve section anchors when linking to a heading.
 
 When renaming a page or heading, update every affected link. Keep setup assumptions and feature status accurate as the implementation develops.
 
@@ -134,5 +136,5 @@ No project license was supplied with the brief. Consult the repository's license
 
 ---
 
-**Previous:** [← 3. Usage](03-Usage.md)  
-**Return to start:** [1. Home →](Home.md)
+**Previous:** [← 3. Usage](https://github.com/fausto-gonzalez/VCC_3/wiki/03-Usage)  
+**Return to start:** [1. Home →](https://github.com/fausto-gonzalez/VCC_3/wiki/Home)
