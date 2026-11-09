@@ -40,7 +40,3 @@ Thumbs.db
 ##########################
 Screenshot*.png
 terminal.png
-
-# Ignore Markdown files except README.md
-*.md
-!README.md
